@@ -36,7 +36,7 @@ public:
 
         reverse(path.begin(), path.end());
         vector<vector<int>> result;
-        for (int i = 0; i < path.size() - 1; ++i) {
+        for (int i = 0; i < path.size() - 1; i++) {
             result.push_back({path[i], path[i + 1]});
         }
         return result;
